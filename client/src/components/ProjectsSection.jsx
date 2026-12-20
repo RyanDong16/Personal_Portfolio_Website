@@ -119,7 +119,7 @@ const projects = [
         image: "/projects/christmasbrochure.gif",
         tags: ["Canva", "Marketing", "Graphic Design"],
         demoUrl: "https://drive.google.com/file/d/1cVoj5CTimCx8-zb2YVrGQItaCL3Viqx1/view?usp=sharing",
-        githubUrl: "...",
+        githubUrl: "https://canva.link/v4kzb6lghhoyguc",
     },
     {
         id: 9,
@@ -241,6 +241,17 @@ const projects = [
         tags: ["React", "Student Film", "Graphic Design", "Render"],
         demoUrl: "https://www.frontrowmovie.com/",
         githubUrl: "https://github.com/RyanDong16/Front-Row-Website",
+    },
+    {
+        id: 22,
+        category: "Art",
+        title: "RTA October 2026 Newsletter",
+        description:
+            "This project highlights the October 2026 edition of Righteous Talent Agency's monthly newsletter, featuring recent client achievements, new entertainment releases, roster updates, and seasonal entertainment events. Designed to keep clients and industry professionals informed and connected, the newsletter combines engaging editorial content with the agency's established visual identity and professional branding.",
+        image: "/projects/October26Newsletter.png",
+        tags: ["RTA", "Bookings", "Entertainment News", "Talents"],
+        demoUrl: "https://drive.google.com/file/d/1_lqDbKoL3gu5Ak2MCAALjJQQdysQXhaI/view?usp=sharing",
+        githubUrl: "...",
     },
 ];
 
