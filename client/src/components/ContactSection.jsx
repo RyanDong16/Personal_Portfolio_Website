@@ -4,7 +4,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useState } from "react";
 import { sendEmail } from "../api/sendEmail";
 
-const emailKey = "ryan.q.dong@gmail.com";
+const emailKey = "ryandong16.us@gmail.com";
 // import.meta.env.VITE_EMAIL_KEY;
 const phoneKey = "+1 (***) *** - ****";
 // import.meta.env.VITE_PHONE_KEY;
